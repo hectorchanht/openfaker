@@ -1,9 +1,11 @@
 # OpenFaker
 
-**Templates that fake it — honestly.**
+**[繁體中文](README.md) | [English](README.en.md)**
 
-A Dawn Studio project — live at https://openfaker.dawnstudio.app
+**模仿真品的 template — 而且誠實言明。**
 
-Source of the live-initialized landing page; the page itself carries the project's END GOAL, ROADMAP and current STATUS.
+Dawn Studio 項目 — 網站：https://openfaker.dawnstudio.app
 
-Built in the open by one human + AI — Dawn Studio.
+此 repo 是 live-initialized landing page 的 source；頁面本身載有項目的 END GOAL、ROADMAP 及現時 STATUS。
+
+由一個人 + AI 公開建造 — Dawn Studio。
